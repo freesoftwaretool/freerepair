@@ -8,7 +8,7 @@ These little imperfections can ruin what would otherwise be a perfect shot, and 
 
 ### What Is FreeRepair?
 
-![Remove Demo](https://sourceforge.net/p/freerepair/code/ci/main/tree/templates/remove.gif?raw=true)
+![Remove Demo](templates/remove.gif)
 
 **FreeRepair** is an image repair tool powered by the latest AI models. Leveraging the Django framework of Python in conjunction with LaMa model technology, it can precisely remove objects or watermarks, It can also make blurry old images clearer with just one click, enlarge images without distortion, and supports the batch removal of watermarks from multiple images.
 
@@ -36,18 +36,18 @@ Unlike web-based editors where you upload an image to a server for processing, F
 
 **Note:** You can download the file by visiting the URL above using any browser.
 
-**Detailed Download Instructions:** Simply enter https://www.pylike.com/static/freerepair/FreeRepair-V2.1.1.zip directly into your browser's address bar. Once you press the "Enter" key on your keyboard, the browser will immediately begin downloading the file. Please note that some browsers may display a dialog box asking if you wish to save the file; clicking the "Save" button will automatically store the file in your browser's default "Downloads" folder, as illustrated in the figure below.
+**Detailed Download Instructions:** Simply enter "https://www.pylike.com/static/freerepair/FreeRepair-V2.1.1.zip" directly into your browser's address bar. Once you press the "Enter" key on your keyboard, the browser will immediately begin downloading the file. Please note that some browsers may display a dialog box asking if you wish to save the file; clicking the "Save" button will automatically store the file in your browser's default "Downloads" folder, as illustrated in the figure below.
 
-![Downloading via Browser](https://sourceforge.net/p/freerepair/code/ci/main/tree/templates/download.jpg?raw=true)
+![Downloading via Browser](templates/download.jpg)
 
-![FreeRepair-V2.1.1.zip File](https://sourceforge.net/p/freerepair/code/ci/main/tree/templates/zipfile.jpg?raw=true)
+![FreeRepair-V2.1.1.zip File](templates/zipfile.jpg)
 
 ### Open FreeRepair
 
-![Double-click FreeRepair.bat to Launch](https://sourceforge.net/p/freerepair/code/ci/main/tree/templates/start.jpg?raw=true)
+![Double-click FreeRepair.bat to Launch](templates/start.jpg)
 
 As shown in the above figure, after downloading, the FreeRepair-V2.1.1.zip compressed file is obtained. After decompressing the compressed file, a folder named "FreeRepair" appears, containing all project files, and this "FreeRepair" folder can be copied and stored in any location on the computer. No installation or configuration is required, and do not modify the components in the "FreeRepair" folder at will. After clicking into the "FreeRepair" folder, you will find a startup file named "FreeRepair.bat". Simply double-click "FreeRepair.bat" to launch the FreeRepair tool, as illustrated in the figure below.
 
-![Homepage Showcase](https://sourceforge.net/p/freerepair/code/ci/main/tree/homepage.jpg?raw=true)
+![Homepage Showcase](homepage.jpg)
 
-![Edit Page Showcase](https://sourceforge.net/p/freerepair/code/ci/main/tree/operationpage.jpg?raw=true)
+![Edit Page Showcase](operationpage.jpg)
